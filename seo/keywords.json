@@ -151,6 +151,12 @@
         "12V fridge power consumption",
         "12V fridge battery"
       ]
+    },
+    "/guides/how-to-store-a-power-station/": {
+      "primary": "how to store a portable power station",
+      "secondary": [
+        "How should I store a portable power station between power outages so it is ready and the battery lasts?"
+      ]
     }
   }
 }
