@@ -2,23 +2,6 @@
   "_about": "Queue of guides for the weekly auto-draft system (scripts/draft-guide.mjs). The first topic in 'queue' whose guide doesn't exist yet (and has no open draft) is written next. Facts here are checked by hand; the AI may only use these numbers (plus the site's appliance data and simple arithmetic). Add new topics at the end. Finished topics move to 'done'.",
   "queue": [
     {
-      "slug": "how-to-store-a-power-station",
-      "keyword": "how to store a portable power station",
-      "question": "How should I store a portable power station between power outages so it is ready and the battery lasts?",
-      "angle": "A practical storage checklist for people who keep a power station for emergencies.",
-      "facts": [
-        "Store it partly charged — often around 50–80% — unless the manual says otherwise.",
-        "Top it up every 3–6 months; all batteries slowly lose charge while stored.",
-        "Keep it in a cool, dry place out of direct sun; avoid hot cars and damp garages.",
-        "Most lithium batteries should not be charged below 32°F (0°C) unless they have built-in heating; capacity also drops in the cold.",
-        "LiFePO4 power stations are commonly rated for about 3,000–4,000 cycles; NMC units about 500–1,000 cycles.",
-        "Charge it fully and test it before storm season by running a lamp or fan from it.",
-        "Keep cables, adapters and the manual stored with it."
-      ],
-      "relatedTools": ["power-station-size", "solar-charging-time"],
-      "relatedGuides": ["lifepo4-vs-lithium-ion-power-station", "watts-vs-watt-hours"]
-    },
-    {
       "slug": "power-station-for-window-ac",
       "keyword": "power station to run a window AC",
       "question": "Can a portable power station run a window air conditioner, and for how long?",
@@ -33,8 +16,14 @@
         "Central air conditioners run on 240 V and cannot be run by most portable power stations.",
         "Cooling tips: cool one small room, close blinds, run the AC on a higher temperature setting, use fans, add solar during the day."
       ],
-      "relatedTools": ["power-station-size", "appliance-wattage"],
-      "relatedGuides": ["power-station-space-heater", "watts-vs-watt-hours"]
+      "relatedTools": [
+        "power-station-size",
+        "appliance-wattage"
+      ],
+      "relatedGuides": [
+        "power-station-space-heater",
+        "watts-vs-watt-hours"
+      ]
     },
     {
       "slug": "power-station-for-chest-freezer",
@@ -50,8 +39,14 @@
         "Chest freezers lose less cold air when opened than upright freezers because cold air sinks.",
         "Tips: keep it full (add jugs of water), keep the lid closed, run it in bursts while checking temperature with a thermometer, keep it in a cool place."
       ],
-      "relatedTools": ["power-station-size", "appliance-wattage"],
-      "relatedGuides": ["power-station-for-refrigerator", "power-station-for-12v-fridge"]
+      "relatedTools": [
+        "power-station-size",
+        "appliance-wattage"
+      ],
+      "relatedGuides": [
+        "power-station-for-refrigerator",
+        "power-station-for-12v-fridge"
+      ]
     },
     {
       "slug": "power-station-for-laptop",
@@ -67,8 +62,14 @@
         "Switch off the AC inverter when not needed — it uses power even with nothing plugged in.",
         "US airlines commonly allow lithium batteries up to 100 Wh in carry-on without approval; most power stations are larger — check the airline's rules."
       ],
-      "relatedTools": ["power-station-size", "appliance-wattage"],
-      "relatedGuides": ["power-station-for-starlink", "watts-vs-watt-hours"]
+      "relatedTools": [
+        "power-station-size",
+        "appliance-wattage"
+      ],
+      "relatedGuides": [
+        "power-station-for-starlink",
+        "watts-vs-watt-hours"
+      ]
     },
     {
       "slug": "power-station-for-electric-blanket",
@@ -84,8 +85,14 @@
         "Safety: follow the blanket's instructions, don't fold or bunch it while on, and don't use damaged blankets.",
         "Some 12 V heated blankets can run from the power station's 12 V port, which is more efficient than AC."
       ],
-      "relatedTools": ["power-station-size", "appliance-wattage"],
-      "relatedGuides": ["power-station-space-heater", "power-station-for-diesel-heater"]
+      "relatedTools": [
+        "power-station-size",
+        "appliance-wattage"
+      ],
+      "relatedGuides": [
+        "power-station-space-heater",
+        "power-station-for-diesel-heater"
+      ]
     },
     {
       "slug": "power-station-for-coffee-maker",
@@ -101,8 +108,14 @@
         "Manual options (pour-over with kettle-boiled water, French press) use only the kettle's energy.",
         "Avoid running the coffee maker at the same moment a fridge compressor starts if the power station is near its output limit."
       ],
-      "relatedTools": ["power-station-size", "appliance-wattage"],
-      "relatedGuides": ["power-station-for-microwave", "power-station-for-camping"]
+      "relatedTools": [
+        "power-station-size",
+        "appliance-wattage"
+      ],
+      "relatedGuides": [
+        "power-station-for-microwave",
+        "power-station-for-camping"
+      ]
     },
     {
       "slug": "how-long-to-charge-a-power-station",
@@ -118,8 +131,14 @@
         "Charging from 20% to 80% is faster than 0–100% because charging slows at the top.",
         "Don't charge most lithium batteries below 32°F (0°C) unless the unit has battery heating."
       ],
-      "relatedTools": ["solar-charging-time", "power-station-size"],
-      "relatedGuides": ["power-station-for-camping", "how-to-store-a-power-station"]
+      "relatedTools": [
+        "solar-charging-time",
+        "power-station-size"
+      ],
+      "relatedGuides": [
+        "power-station-for-camping",
+        "how-to-store-a-power-station"
+      ]
     },
     {
       "slug": "power-station-for-home-backup",
@@ -135,9 +154,22 @@
         "Battery power stations make no fumes and can be used indoors, unlike gas generators.",
         "Plan essentials first: food cold, communication, light, medical devices, flood protection."
       ],
-      "relatedTools": ["power-station-size", "generator-vs-power-station-cost"],
-      "relatedGuides": ["power-station-for-refrigerator", "power-station-for-sump-pump"]
+      "relatedTools": [
+        "power-station-size",
+        "generator-vs-power-station-cost"
+      ],
+      "relatedGuides": [
+        "power-station-for-refrigerator",
+        "power-station-for-sump-pump"
+      ]
     }
   ],
-  "done": []
+  "done": [
+    {
+      "slug": "how-to-store-a-power-station",
+      "keyword": "how to store a portable power station",
+      "drafted": "2026-12-14",
+      "model": "gemini/gemini-3.8-flash"
+    }
+  ]
 }
